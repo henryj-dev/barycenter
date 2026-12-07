@@ -86,7 +86,7 @@ jobs:
           # 전부 로컬 객체만 읽는다(핀 검사의 `worktree add` 포함) — 네트워크로 나갈
           # 일이 없는데 토큰을 트리에 두면 포크가 보낸 코드가 집을 수 있는 것만 남는다.
           persist-credentials: false
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           # 버전은 `.nvmrc` 한 군데에 있다. 워크플로 넷이 잡 여섯을 들고 있는데
           # 숫자를 각자 들면 올릴 때 하나가 남는다 — 이 저장소가 문서에서 이미 겪은
@@ -211,7 +211,7 @@ jobs:
           # 그 커밋을 못 찾는다. 저장소가 작으니 통째로 받는다.
           fetch-depth: 0
           persist-credentials: false
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .nvmrc
           cache: npm
@@ -430,7 +430,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .nvmrc
           cache: npm
